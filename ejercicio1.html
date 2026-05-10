@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1</title>
+
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<div class="caja">
+
+    <h2>Ejercicio 1: Suma de dos números</h2>
+
+    <p>Ingrese dos números:</p>
+
+    <input type="number" id="numero1" placeholder="Número 1">
+
+    <input type="number" id="numero2" placeholder="Número 2">
+
+    <br><br>
+
+    <button onclick="sumar()">Sumar</button>
+
+    <p id="resultado"></p>
+
+</div>
+
+<script>
+
+function sumar(){
+
+    let n1 = Number(document.getElementById("numero1").value);
+
+    let n2 = Number(document.getElementById("numero2").value);
+
+    let suma = n1 + n2;
+
+    document.getElementById("resultado").innerHTML =
+    "La suma es: " + suma;
+
+}
+
+</script>
+
+</body>
+</html>
